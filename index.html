@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HumanityHub</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, sans-serif;
+        }
+
+        body{
+            background:#f5f7fa;
+            color:#333;
+        }
+
+        nav{
+            background:#fff;
+            padding:20px 8%;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            box-shadow:0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .logo{
+            font-size:28px;
+            font-weight:bold;
+            color:#2563eb;
+        }
+
+        .nav-links a{
+            text-decoration:none;
+            margin-left:20px;
+            color:#333;
+            font-weight:500;
+        }
+
+        .hero{
+            min-height:85vh;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            text-align:center;
+            padding:40px;
+        }
+
+        .hero-content h1{
+            font-size:3.5rem;
+            margin-bottom:20px;
+        }
+
+        .hero-content p{
+            max-width:800px;
+            margin:auto;
+            font-size:1.2rem;
+            line-height:1.8;
+            color:#666;
+        }
+
+        .buttons{
+            margin-top:30px;
+        }
+
+        .btn{
+            padding:14px 30px;
+            border:none;
+            border-radius:8px;
+            cursor:pointer;
+            font-size:16px;
+            margin:10px;
+            text-decoration:none;
+        }
+
+        .primary{
+            background:#2563eb;
+            color:white;
+        }
+
+        .secondary{
+            background:white;
+            color:#2563eb;
+            border:2px solid #2563eb;
+        }
+
+        .features{
+            padding:80px 8%;
+        }
+
+        .section-title{
+            text-align:center;
+            margin-bottom:50px;
+            font-size:2.5rem;
+        }
+
+        .grid{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+            gap:25px;
+        }
+
+        .card{
+            background:white;
+            padding:25px;
+            border-radius:12px;
+            box-shadow:0 5px 15px rgba(0,0,0,0.08);
+        }
+
+        .card h3{
+            margin-bottom:15px;
+            color:#2563eb;
+        }
+
+        footer{
+            background:#111827;
+            color:white;
+            text-align:center;
+            padding:30px;
+            margin-top:50px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">HumanityHub</div>
+
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#">Volunteer</a>
+            <a href="#">NGOs</a>
+            <a href="#">Community</a>
+            <a href="#">Contact</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Connecting People. Creating Impact.</h1>
+
+            <p>
+                HumanityHub is an open-source social impact platform that
+                connects volunteers, NGOs, communities, and individuals
+                through one unified ecosystem. Discover opportunities,
+                organize initiatives, request support, contribute resources,
+                and collaborate to create meaningful change worldwide.
+            </p>
+
+            <div class="buttons">
+                <a href="#" class="btn primary">Get Started</a>
+                <a href="#" class="btn secondary">Become a Volunteer</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="features">
+
+        <h2 class="section-title">What You Can Do</h2>
+
+        <div class="grid">
+
+            <div class="card">
+                <h3>🤝 Volunteer Opportunities</h3>
+                <p>
+                    Find local and global volunteering opportunities
+                    that match your interests and skills.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>🏢 NGO Collaboration</h3>
+                <p>
+                    Connect with NGOs, participate in initiatives,
+                    and contribute to meaningful projects.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>📢 Community Initiatives</h3>
+                <p>
+                    Create and manage social campaigns,
+                    fundraising events, and local activities.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>❤️ Resource Sharing</h3>
+                <p>
+                    Donate resources, share knowledge,
+                    and support communities in need.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>🌎 Global Impact Dashboard</h3>
+                <p>
+                    Track volunteer hours, campaign results,
+                    and overall social impact.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>🤖 AI-Powered Assistance</h3>
+                <p>
+                    Smart recommendations for volunteering,
+                    community engagement, and project discovery.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer>
+        <h3>HumanityHub</h3>
+        <p>Empowering Communities Through Technology</p>
+        <br>
+        <p>© 2026 HumanityHub. Open Source for Social Good.</p>
+    </footer>
+
+</body>
+</html>
